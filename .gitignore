@@ -1,0 +1,104 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Build output
+dist/
+build/
+out/
+.next/
+.turbo/
+.vite/
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# Cache
+.cache/
+.eslintcache
+.stylelintcache
+.parcel-cache
+.npm
+
+# Coverage / testing
+coverage/
+*.lcov
+.nyc_output
+
+# Editor / IDE
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Vercel
+.vercel
+
+# Misc
+*.pem
+
+
+# Directory
+odb_app/node_modules/
+odb_app/.next/
+odb_app/dist/
+odb_app/build/
+odb_app/out/
+odb_app/.turbo/
+odb_app/.vite/
+odb_app/*.tsbuildinfo
+odb_app/coverage/
+odb_app/.cache/
+odb_app/.eslintcache
+odb_app/.stylelintcache
+odb_app/.parcel-cache
+odb_app/.npm
+odb_app/.vercel 
+
+odb-admin-dashboard/node_modules/
+odb-admin-dashboard/.next/
+odb-admin-dashboard/dist/
+odb-admin-dashboard/build/
+odb-admin-dashboard/out/
+odb-admin-dashboard/.turbo/
+odb-admin-dashboard/.vite/
+odb-admin-dashboard/*.tsbuildinfo
+odb-admin-dashboard/coverage/
+odb-admin-dashboard/.cache/
+odb-admin-dashboard/.eslintcache
+odb-admin-dashboard/.stylelintcache
+odb-admin-dashboard/.parcel-cache
+odb-admin-dashboard/.npm
